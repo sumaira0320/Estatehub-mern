@@ -2,6 +2,10 @@
 
 Full-stack MERN property management system with listings and search, live at [estatehub.site](https://estatehub.site).
 
+## Live Demo
+
+🌐 https://estatehub.site
+
 ## About
 
 Estate Hub is a live, deployed property management system built with the MERN stack. The repository is organized into `backend` and `frontend` folders.

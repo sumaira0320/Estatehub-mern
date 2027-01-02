@@ -12,8 +12,11 @@ Estate Hub is a live, deployed property management system. The repository is org
 
 ## Features
 
-- Property listings
-- Property search
+- Public pages: Home, About, Properties, Contact, and Developer
+- Property listings and property search
+- Login and registration with JWT authentication
+- Protected admin dashboard with sections for properties, tenants, agents, payments, bookings, profile, and settings
+- REST API with route groups for auth, properties, agents, tenants, and payments, plus a health-check endpoint
 - Live deployment at https://estatehub.site
 
 ## Tech Stack
@@ -22,6 +25,21 @@ Estate Hub is a live, deployed property management system. The repository is org
 - **Backend:** Node.js, Express, JWT authentication, bcryptjs, Multer
 - **Database:** MySQL (via the `mysql2` driver)
 - **Language:** JavaScript
+
+## API Overview
+
+The Express API (`backend/src/server.js`) mounts these route groups:
+
+| Route | Purpose |
+| --- | --- |
+| `GET /api/health` | Health check — returns API status and timestamp |
+| `/api/auth` | Authentication (login / register) |
+| `/api/properties` | Property listings |
+| `/api/agents` | Agents |
+| `/api/tenants` | Tenants |
+| `/api/payments` | Payments |
+
+Uploaded files are served from `/uploads`.
 
 ## Project Structure
 
